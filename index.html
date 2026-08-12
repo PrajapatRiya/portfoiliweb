@@ -1,0 +1,693 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Samir - Modern Full-Stack & Mobile Web Developer Portfolio. Specializing in HTML, CSS, JS, React, Tailwind CSS, SQL, React Native, and MongoDB.">
+  <meta name="keywords" content="Samir Developer, Web Developer, React Developer, React Native, Tailwind CSS, Full Stack, Portfolio">
+  <meta name="author" content="Samir">
+  <title>Samir | Full-Stack & Mobile Developer</title>
+
+  <!-- Google Fonts: Outfit & Fira Code -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <!-- Main CSS File -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Ambient Interactive Canvas Background -->
+  <canvas id="bg-canvas"></canvas>
+
+  <!-- Navigation Bar -->
+  <header class="navbar" id="navbar">
+    <div class="container">
+      <a href="#home" class="logo" id="nav-logo">
+        <span class="logo-dot"></span>
+        Samir<span class="text-gradient">.dev</span>
+      </a>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <a href="#contact" class="btn btn-primary" id="hire-me-btn">
+          <span>Hire Me</span>
+          <i class="fa-solid fa-arrow-right"></i>
+        </a>
+        <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle navigation menu">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero section" id="home">
+    <div class="container">
+      <div class="hero-grid">
+        <div class="hero-content">
+          <div class="hero-greeting">
+            <i class="fa-solid fa-circle-dot"></i>
+            <span>Available for Full-Time & Freelance Projects</span>
+          </div>
+
+          <h1 class="hero-title">
+            Building Digital Experiences That <span class="text-gradient">Inspire</span>
+          </h1>
+
+          <div class="hero-typing-wrapper">
+            <span>I am a&nbsp;</span>
+            <span id="typing-text" class="text-gradient-violet"></span>
+            <span class="typing-cursor"></span>
+          </div>
+
+          <p class="hero-description">
+            Passionate Web & Mobile Developer specializing in crafting ultra-responsive web applications, modern mobile apps, and robust database architectures using cutting-edge technologies.
+          </p>
+
+          <div class="hero-cta">
+            <a href="#projects" class="btn btn-primary" id="btn-explore-projects">
+              <span>View Projects</span>
+              <i class="fa-solid fa-folder-open"></i>
+            </a>
+            <a href="#contact" class="btn btn-outline" id="btn-contact-me">
+              <span>Contact Me</span>
+              <i class="fa-solid fa-paper-plane"></i>
+            </a>
+          </div>
+
+          <div class="hero-socials">
+            <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="GitHub Profile" id="github-link">
+              <i class="fa-brands fa-github"></i>
+            </a>
+            <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="LinkedIn Profile" id="linkedin-link">
+              <i class="fa-brands fa-linkedin-in"></i>
+            </a>
+            <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="Twitter Profile" id="twitter-link">
+              <i class="fa-brands fa-x-twitter"></i>
+            </a>
+            <a href="mailto:samir.dev@example.com" class="social-icon" aria-label="Email Samir" id="email-link">
+              <i class="fa-solid fa-envelope"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="avatar-wrapper">
+            <img src="assets/samir_profile.png" alt="Samir - Web Developer Profile" class="avatar-img">
+            
+            <div class="floating-badge badge-top-right">
+              <i class="fa-brands fa-react text-gradient"></i>
+              <div class="badge-text">
+                <span class="badge-title">React & Native</span>
+                <span class="badge-sub">Cross-Platform</span>
+              </div>
+            </div>
+
+            <div class="floating-badge badge-bottom-left">
+              <i class="fa-solid fa-database" style="color: var(--accent-mint);"></i>
+              <div class="badge-text">
+                <span class="badge-title">SQL & MongoDB</span>
+                <span class="badge-sub">Backend Data</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="about section" id="about">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-badge">
+          <i class="fa-solid fa-user-check"></i>
+          <span>About Me</span>
+        </div>
+        <h2 class="section-title">Driven by Curiosity & Code</h2>
+        <p class="section-subtitle">Combining clean UI design with scalable server architectures.</p>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-card">
+          <p class="about-text">
+            Hello! I'm <strong>Samir</strong>, a versatile Web Developer who loves turning complex problems into elegant, user-centric web and mobile solutions. With hands-on expertise across both frontend user interfaces and backend database engines, I bridge the gap between design and functionality.
+          </p>
+          <p class="about-text">
+            Whether constructing responsive web apps with <strong>React</strong> & <strong>Tailwind CSS</strong>, shipping native iOS & Android applications with <strong>React Native</strong>, or structuring high-performance query pipelines in <strong>SQL</strong> and <strong>MongoDB</strong>, I focus on delivering clean, maintainable, and high-performance software.
+          </p>
+
+          <div class="about-stats">
+            <div class="stat-box">
+              <span class="stat-number text-gradient" data-target="3">3+</span>
+              <span class="stat-label">Years Exp.</span>
+            </div>
+            <div class="stat-box">
+              <span class="stat-number text-gradient" data-target="25">25+</span>
+              <span class="stat-label">Projects Built</span>
+            </div>
+            <div class="stat-box">
+              <span class="stat-number text-gradient" data-target="8">8</span>
+              <span class="stat-label">Core Techs</span>
+            </div>
+            <div class="stat-box">
+              <span class="stat-number text-gradient" data-target="100">100%</span>
+              <span class="stat-label">Client Satisfaction</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="code-window">
+          <div class="code-header">
+            <div class="code-dots">
+              <span class="dot dot-red"></span>
+              <span class="dot dot-yellow"></span>
+              <span class="dot dot-green"></span>
+            </div>
+            <span class="code-title">samir-profile.js</span>
+          </div>
+          <div class="code-content">
+            <pre><code><span class="code-keyword">const</span> <span class="code-var">developer</span> = {
+  <span class="code-prop">name</span>: <span class="code-string">'Samir'</span>,
+  <span class="code-prop">role</span>: <span class="code-string">'Full-Stack & Mobile Developer'</span>,
+  <span class="code-prop">passions</span>: [<span class="code-string">'UI/UX'</span>, <span class="code-string">'Clean Code'</span>, <span class="code-string">'Performance'</span>],
+  <span class="code-prop">skills</span>: [
+    <span class="code-string">'HTML'</span>, <span class="code-string">'CSS'</span>, <span class="code-string">'JavaScript'</span>,
+    <span class="code-string">'React'</span>, <span class="code-string">'Tailwind CSS'</span>,
+    <span class="code-string">'React Native'</span>, <span class="code-string">'SQL'</span>, <span class="code-string">'MongoDB'</span>
+  ],
+  <span class="code-prop">hardWorker</span>: <span class="code-keyword">true</span>,
+  <span class="code-func">codeQuality</span>: () => <span class="code-string">'Strictly Exceptional'</span>
+};
+
+<span class="code-comment">// Ready to bring your next big idea to life!</span>
+<span class="code-var">console</span>.log(<span class="code-string">`Let's connect & build!`</span>);</code></pre>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section class="skills section" id="skills">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-badge">
+          <i class="fa-solid fa-code"></i>
+          <span>Tech Stack</span>
+        </div>
+        <h2 class="section-title">My Technical Superpowers</h2>
+        <p class="section-subtitle">Here are the key languages, frameworks, and databases I work with daily.</p>
+      </div>
+
+      <!-- Skills Filter Tabs -->
+      <div class="skills-filter">
+        <button class="filter-btn active" data-filter="all" id="filter-skill-all">All Techs</button>
+        <button class="filter-btn" data-filter="frontend" id="filter-skill-frontend">Frontend</button>
+        <button class="filter-btn" data-filter="mobile" id="filter-skill-mobile">Mobile</button>
+        <button class="filter-btn" data-filter="backend" id="filter-skill-backend">Backend & DB</button>
+      </div>
+
+      <!-- Skills Grid -->
+      <div class="skills-grid" id="skills-grid">
+
+        <!-- 1. HTML -->
+        <div class="skill-card" data-category="frontend" data-tech="html">
+          <div class="skill-card-top">
+            <div class="skill-icon-wrapper">
+              <i class="fa-brands fa-html5"></i>
+            </div>
+            <span class="skill-level-text">95% Mastery</span>
+          </div>
+          <div>
+            <h3 class="skill-name">HTML5</h3>
+            <p style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.3rem;">Semantic structure, accessibility (a11y), and SEO best practices.</p>
+            <div class="skill-progress-bar">
+              <div class="skill-progress-fill" data-progress="95"></div>
+            </div>
+            <div class="skill-tags">
+              <span class="skill-tag">Semantic HTML</span>
+              <span class="skill-tag">SEO</span>
+              <span class="skill-tag">DOM</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 2. CSS -->
+        <div class="skill-card" data-category="frontend" data-tech="css">
+          <div class="skill-card-top">
+            <div class="skill-icon-wrapper">
+              <i class="fa-brands fa-css3-alt"></i>
+            </div>
+            <span class="skill-level-text">92% Mastery</span>
+          </div>
+          <div>
+            <h3 class="skill-name">CSS3</h3>
+            <p style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.3rem;">Flexbox, CSS Grid, Glassmorphism, and responsive keyframe animations.</p>
+            <div class="skill-progress-bar">
+              <div class="skill-progress-fill" data-progress="92"></div>
+            </div>
+            <div class="skill-tags">
+              <span class="skill-tag">Flexbox & Grid</span>
+              <span class="skill-tag">Animations</span>
+              <span class="skill-tag">Variables</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 3. JavaScript -->
+        <div class="skill-card" data-category="frontend" data-tech="js">
+          <div class="skill-card-top">
+            <div class="skill-icon-wrapper">
+              <i class="fa-brands fa-square-js"></i>
+            </div>
+            <span class="skill-level-text">90% Mastery</span>
+          </div>
+          <div>
+            <h3 class="skill-name">JavaScript (ES6+)</h3>
+            <p style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.3rem;">Async/Await, Promises, Closures, Event Loops, & REST API integration.</p>
+            <div class="skill-progress-bar">
+              <div class="skill-progress-fill" data-progress="90"></div>
+            </div>
+            <div class="skill-tags">
+              <span class="skill-tag">ES6+</span>
+              <span class="skill-tag">Async / Fetch</span>
+              <span class="skill-tag">DOM Manipulation</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 4. React -->
+        <div class="skill-card" data-category="frontend" data-tech="react">
+          <div class="skill-card-top">
+            <div class="skill-icon-wrapper">
+              <i class="fa-brands fa-react"></i>
+            </div>
+            <span class="skill-level-text">88% Mastery</span>
+          </div>
+          <div>
+            <h3 class="skill-name">React</h3>
+            <p style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.3rem;">Component architecture, Hooks, Context API, & state management.</p>
+            <div class="skill-progress-bar">
+              <div class="skill-progress-fill" data-progress="88"></div>
+            </div>
+            <div class="skill-tags">
+              <span class="skill-tag">Hooks</span>
+              <span class="skill-tag">Router</span>
+              <span class="skill-tag">Virtual DOM</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 5. Tailwind CSS -->
+        <div class="skill-card" data-category="frontend" data-tech="tailwind">
+          <div class="skill-card-top">
+            <div class="skill-icon-wrapper">
+              <i class="fa-solid fa-wind"></i>
+            </div>
+            <span class="skill-level-text">90% Mastery</span>
+          </div>
+          <div>
+            <h3 class="skill-name">Tailwind CSS</h3>
+            <p style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.3rem;">Utility-first layout building, custom theme configuration, & rapid UI prototyping.</p>
+            <div class="skill-progress-bar">
+              <div class="skill-progress-fill" data-progress="90"></div>
+            </div>
+            <div class="skill-tags">
+              <span class="skill-tag">Utility First</span>
+              <span class="skill-tag">Custom Theme</span>
+              <span class="skill-tag">Responsive UI</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 6. React Native -->
+        <div class="skill-card" data-category="mobile" data-tech="reactnative">
+          <div class="skill-card-top">
+            <div class="skill-icon-wrapper">
+              <i class="fa-solid fa-mobile-screen-button"></i>
+            </div>
+            <span class="skill-level-text">85% Mastery</span>
+          </div>
+          <div>
+            <h3 class="skill-name">React Native</h3>
+            <p style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.3rem;">Cross-platform iOS and Android native apps with Expo & native components.</p>
+            <div class="skill-progress-bar">
+              <div class="skill-progress-fill" data-progress="85"></div>
+            </div>
+            <div class="skill-tags">
+              <span class="skill-tag">iOS & Android</span>
+              <span class="skill-tag">Expo</span>
+              <span class="skill-tag">Native Components</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 7. SQL -->
+        <div class="skill-card" data-category="backend" data-tech="sql">
+          <div class="skill-card-top">
+            <div class="skill-icon-wrapper">
+              <i class="fa-solid fa-database"></i>
+            </div>
+            <span class="skill-level-text">85% Mastery</span>
+          </div>
+          <div>
+            <h3 class="skill-name">SQL</h3>
+            <p style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.3rem;">Relational schema design, complex JOINs, indexing, & transaction security.</p>
+            <div class="skill-progress-bar">
+              <div class="skill-progress-fill" data-progress="85"></div>
+            </div>
+            <div class="skill-tags">
+              <span class="skill-tag">MySQL/PostgreSQL</span>
+              <span class="skill-tag">Queries & JOINs</span>
+              <span class="skill-tag">Schema Design</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 8. MongoDB -->
+        <div class="skill-card" data-category="backend" data-tech="mongodb">
+          <div class="skill-card-top">
+            <div class="skill-icon-wrapper">
+              <i class="fa-solid fa-server"></i>
+            </div>
+            <span class="skill-level-text">82% Mastery</span>
+          </div>
+          <div>
+            <h3 class="skill-name">MongoDB</h3>
+            <p style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.3rem;">NoSQL document storage, aggregation pipelines, Mongoose ORM, & scaling.</p>
+            <div class="skill-progress-bar">
+              <div class="skill-progress-fill" data-progress="82"></div>
+            </div>
+            <div class="skill-tags">
+              <span class="skill-tag">NoSQL</span>
+              <span class="skill-tag">Mongoose</span>
+              <span class="skill-tag">Aggregation</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section class="projects section" id="projects">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-badge">
+          <i class="fa-solid fa-laptop-code"></i>
+          <span>Portfolio Showcase</span>
+        </div>
+        <h2 class="section-title">Featured Works & Projects</h2>
+        <p class="section-subtitle">Explore a selection of recent web, mobile, and full-stack projects built by Samir.</p>
+      </div>
+
+      <!-- Project Filter Tabs -->
+      <div class="skills-filter">
+        <button class="filter-btn active" data-project-filter="all" id="filter-proj-all">All Projects</button>
+        <button class="filter-btn" data-project-filter="web" id="filter-proj-web">Web Applications</button>
+        <button class="filter-btn" data-project-filter="mobile" id="filter-proj-mobile">Mobile Apps</button>
+        <button class="filter-btn" data-project-filter="fullstack" id="filter-proj-fullstack">Full-Stack</button>
+      </div>
+
+      <!-- Projects Grid -->
+      <div class="projects-grid" id="projects-grid">
+
+        <!-- Project 1: DevPulse E-Commerce Platform -->
+        <article class="project-card" data-project-category="fullstack" data-id="1">
+          <div class="project-image-wrapper">
+            <img src="assets/project_ecommerce.png" alt="DevPulse E-Commerce Platform" class="project-img">
+            <div class="project-overlay">
+              <button class="project-btn open-modal-btn" data-project-id="1" aria-label="Quick View Details">
+                <i class="fa-solid fa-eye"></i>
+              </button>
+              <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="project-btn" aria-label="View Source Code">
+                <i class="fa-brands fa-github"></i>
+              </a>
+            </div>
+          </div>
+          <div class="project-content">
+            <span class="project-category">Full-Stack E-Commerce</span>
+            <h3 class="project-title">DevPulse Store & Analytics</h3>
+            <p class="project-description">
+              A high-performance modern e-commerce dashboard featuring real-time inventory tracking, shopping cart, and SQL-backed order management.
+            </p>
+            <div class="project-tech-stack">
+              <span class="tech-badge">React</span>
+              <span class="tech-badge">Tailwind CSS</span>
+              <span class="tech-badge">SQL</span>
+              <span class="tech-badge">MongoDB</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 2: FitTrack Mobile App -->
+        <article class="project-card" data-project-category="mobile" data-id="2">
+          <div class="project-image-wrapper">
+            <img src="assets/project_mobile_fitness.png" alt="FitTrack Mobile App" class="project-img">
+            <div class="project-overlay">
+              <button class="project-btn open-modal-btn" data-project-id="2" aria-label="Quick View Details">
+                <i class="fa-solid fa-eye"></i>
+              </button>
+              <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="project-btn" aria-label="View Source Code">
+                <i class="fa-brands fa-github"></i>
+              </a>
+            </div>
+          </div>
+          <div class="project-content">
+            <span class="project-category">React Native Mobile App</span>
+            <h3 class="project-title">FitTrack Native Tracker</h3>
+            <p class="project-description">
+              Cross-platform fitness tracking app with real-time workout stats, heart rate monitors, and dark sleek user interface components.
+            </p>
+            <div class="project-tech-stack">
+              <span class="tech-badge">React Native</span>
+              <span class="tech-badge">JavaScript</span>
+              <span class="tech-badge">SQL</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 3: Nexus Task Workspace -->
+        <article class="project-card" data-project-category="web" data-id="3">
+          <div class="project-image-wrapper">
+            <img src="assets/project_task_nexus.png" alt="Nexus Realtime Workspace" class="project-img">
+            <div class="project-overlay">
+              <button class="project-btn open-modal-btn" data-project-id="3" aria-label="Quick View Details">
+                <i class="fa-solid fa-eye"></i>
+              </button>
+              <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="project-btn" aria-label="View Source Code">
+                <i class="fa-brands fa-github"></i>
+              </a>
+            </div>
+          </div>
+          <div class="project-content">
+            <span class="project-category">Web Workspace</span>
+            <h3 class="project-title">Nexus Collaborative Task Board</h3>
+            <p class="project-description">
+              Glassmorphic Kanban task board featuring drag-and-drop workflow cards, team collaboration comments, and dark theme toggles.
+            </p>
+            <div class="project-tech-stack">
+              <span class="tech-badge">React</span>
+              <span class="tech-badge">Tailwind CSS</span>
+              <span class="tech-badge">MongoDB</span>
+              <span class="tech-badge">JS</span>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Project Details Modal Popup -->
+  <div class="modal-overlay" id="project-modal" aria-hidden="true">
+    <div class="modal-card">
+      <button class="modal-close-btn" id="modal-close" aria-label="Close Project Modal">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+      <img src="" alt="Project Preview" class="modal-header-img" id="modal-img">
+      <div class="modal-body">
+        <span class="project-category" id="modal-category">Category</span>
+        <h2 class="modal-title" id="modal-title">Project Title</h2>
+        <p class="modal-details-text" id="modal-description">Detailed overview goes here.</p>
+
+        <h4 style="margin-bottom: 1rem; color: #fff;">Key Technical Highlights</h4>
+        <ul class="modal-features-list" id="modal-features">
+          <!-- Dynamic List items -->
+        </ul>
+
+        <div style="display: flex; gap: 1rem; flex-wrap: wrap; margin-top: 2rem;">
+          <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="btn btn-primary" id="modal-live-link">
+            <span>Live Demo</span>
+            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+          </a>
+          <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="btn btn-outline" id="modal-github-link">
+            <span>GitHub Repository</span>
+            <i class="fa-brands fa-github"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Contact Section -->
+  <section class="contact section" id="contact">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-badge">
+          <i class="fa-solid fa-paper-plane"></i>
+          <span>Get In Touch</span>
+        </div>
+        <h2 class="section-title">Let's Build Something Great Together</h2>
+        <p class="section-subtitle">Have a project idea, a freelance request, or a job offer? Send me a message!</p>
+      </div>
+
+      <div class="contact-grid">
+        <!-- Contact Details Card -->
+        <div class="contact-info-card">
+          <h3 style="font-size: 1.5rem; margin-bottom: 1.5rem;">Contact Information</h3>
+
+          <div class="contact-info-item">
+            <div class="contact-info-icon">
+              <i class="fa-solid fa-envelope"></i>
+            </div>
+            <div>
+              <div class="contact-info-label">Direct Email</div>
+              <div class="contact-info-val">
+                samir.dev@example.com
+                <button class="copy-btn" data-copy="samir.dev@example.com" title="Copy Email">
+                  <i class="fa-regular fa-copy"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-info-item">
+            <div class="contact-info-icon">
+              <i class="fa-solid fa-phone"></i>
+            </div>
+            <div>
+              <div class="contact-info-label">Phone / WhatsApp</div>
+              <div class="contact-info-val">
+                +1 (555) 382-9104
+                <button class="copy-btn" data-copy="+15553829104" title="Copy Phone">
+                  <i class="fa-regular fa-copy"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-info-item">
+            <div class="contact-info-icon">
+              <i class="fa-solid fa-location-dot"></i>
+            </div>
+            <div>
+              <div class="contact-info-label">Location</div>
+              <div class="contact-info-val">Remote / Worldwide</div>
+            </div>
+          </div>
+
+          <div style="margin-top: 2.5rem;">
+            <h4 style="font-size: 1rem; color: var(--text-muted); margin-bottom: 1rem;">Connect with Samir</h4>
+            <div class="hero-socials">
+              <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="GitHub Profile">
+                <i class="fa-brands fa-github"></i>
+              </a>
+              <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="LinkedIn Profile">
+                <i class="fa-brands fa-linkedin-in"></i>
+              </a>
+              <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="Twitter Profile">
+                <i class="fa-brands fa-x-twitter"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Contact Interactive Form -->
+        <div class="contact-form-card">
+          <form id="contact-form">
+            <div class="form-group">
+              <label for="name" class="form-label">Your Name</label>
+              <input type="text" id="name" name="name" class="form-input" placeholder="e.g. Alex Morgan" required>
+            </div>
+
+            <div class="form-group">
+              <label for="email" class="form-label">Your Email Address</label>
+              <input type="email" id="email" name="email" class="form-input" placeholder="e.g. alex@example.com" required>
+            </div>
+
+            <div class="form-group">
+              <label for="subject" class="form-label">Subject</label>
+              <input type="text" id="subject" name="subject" class="form-input" placeholder="e.g. New Web App Development Project" required>
+            </div>
+
+            <div class="form-group">
+              <label for="message" class="form-label">Your Message</label>
+              <textarea id="message" name="message" class="form-textarea" placeholder="Tell me about your project or inquiry..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary" style="width: 100%; font-size: 1.05rem;" id="submit-btn">
+              <span>Send Message</span>
+              <i class="fa-solid fa-paper-plane"></i>
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Toast Notification Alert -->
+  <div class="toast-container">
+    <div class="toast" id="toast">
+      <i class="fa-solid fa-circle-check"></i>
+      <span id="toast-message">Message sent successfully!</span>
+    </div>
+  </div>
+
+  <!-- Back-to-Top Floating Button -->
+  <button class="back-to-top" id="back-to-top" aria-label="Scroll back to top">
+    <i class="fa-solid fa-chevron-up"></i>
+  </button>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="logo">
+          <span class="logo-dot"></span>
+          Samir<span class="text-gradient">.dev</span>
+        </div>
+
+        <p class="footer-text">
+          &copy; 2026 Samir. All rights reserved. Crafted with HTML, CSS & JavaScript.
+        </p>
+
+        <div style="display: flex; gap: 1.5rem;">
+          <a href="#home" class="nav-link" style="font-size: 0.85rem;">Home</a>
+          <a href="#about" class="nav-link" style="font-size: 0.85rem;">About</a>
+          <a href="#skills" class="nav-link" style="font-size: 0.85rem;">Skills</a>
+          <a href="#projects" class="nav-link" style="font-size: 0.85rem;">Projects</a>
+          <a href="#contact" class="nav-link" style="font-size: 0.85rem;">Contact</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Main JavaScript Logic -->
+  <script src="script.js"></script>
+</body>
+</html>
